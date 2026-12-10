@@ -1,7 +1,7 @@
 /* Giá, phân loại và chữ ở màn đầu, thanh mua dính và phần mua. Chữ ở phần chi tiết từng vị nằm trong index.html.
    anhKhachDuyet: đổi thành true khi shop đã có đồng ý của phụ huynh cho hai ảnh khách gửi (có mặt trẻ em). Khi còn false, hai ảnh chỉ hiện ở bản xem thử. */
 window.LT = {
-  "ban": 5,
+  "ban": 6,
   "id": 13,
   "url": "https://polome.vn/san-pham/nuoc-ep-lotte-hoa-qua-va-rau-cu-organic-ho-tro-be-phat-trien-chieu-cao-an-ngon-m?utm_source=landing&utm_medium=ban-xoay",
   "giaHop": 448000,
